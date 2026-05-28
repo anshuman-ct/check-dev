@@ -1,0 +1,8 @@
+[
+  { "id": "1", "title": "Scaffold minimal Node/Express/TypeScript app with tooling under /workspace/app and root .gitignore", "status": "in_progress" },
+  { "id": "2", "title": "Implement auth domain, in-memory user repository, and email validation utility", "status": "pending" },
+  { "id": "3", "title": "Implement session middleware and signup API endpoint", "status": "pending" },
+  { "id": "4", "title": "Implement signup and dashboard UI flow with redirect after successful signup", "status": "pending" },
+  { "id": "5", "title": "Add automated tests for acceptance criteria", "status": "pending" },
+  { "id": "6", "title": "Run lint, test, and build; fix issues until clean", "status": "pending" }
+]
